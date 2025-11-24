@@ -1,0 +1,42 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 16px;
+  background-color: rgb(15 23 42 / 70%);
+}
+
+.toggle {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #334155;
+  border-radius: 50%;
+  background-color: transparent;
+  color: #334155;
+  font-size: 20px;
+  cursor: pointer;
+  margin: 0;
+
+  &:hover {
+    color: #38bdf8;
+  }
+}
+
+.toggleCompleted {
+  color: #38bdf8;
+}
+
+.title {
+  flex: 1;
+}
+
+.titleDone {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+.icon {
+  width: 100%;
+  height: 100%;
+}

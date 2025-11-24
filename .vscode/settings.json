@@ -1,0 +1,8 @@
+{
+  "stylelint.enable": true,
+  "stylelint.packageManager": "npm",
+  "stylelint.validate": ["css", "scss", "postcss"],
+  "editor.codeActionsOnSave": {
+    "source.fixAll.stylelint": "explicit"
+  }
+}
