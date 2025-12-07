@@ -1,0 +1,11 @@
+.taskCard {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    gap: 5px;
+    border-radius: 8px; /* Закругление углов рамки */
+    box-shadow: 2px 2px 1px rgb(186, 184, 184); /* Тень рамки */
+    width: 255px;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.53);
+}

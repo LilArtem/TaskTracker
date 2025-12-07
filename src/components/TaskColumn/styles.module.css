@@ -1,0 +1,19 @@
+.TaskColumn {
+    background: linear-gradient(135deg, #e7ecf0, #e1e6ef);
+    border-radius: 8px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    width: 300px;
+}
+
+.ColumnTitle {
+    padding: 10px;
+    font-size: 20px;
+}
+
+.TaskList {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center
+}

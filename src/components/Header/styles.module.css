@@ -1,0 +1,36 @@
+/* Header */
+.appHeader {
+  width: 100%;
+  background: linear-gradient(90deg, #406490, #52b4e8);
+  color: whitesmoke;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Контейнер внутри header */
+.container {
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Заголовок */
+.appHeader :global(h1){
+  font-size: 24px;
+  margin: 0px;
+  margin-left: 10px;
+}
+
+/* Навигация */
+.appHeader :global(a) {
+  color: whitesmoke;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.appHeader :global(a:hover) {
+  color: #ccc;
+}

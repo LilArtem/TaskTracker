@@ -1,0 +1,10 @@
+.TaskBoard {
+    background: linear-gradient(135deg, #f7f7f7, #ebf1f6);
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    flex: 1;
+    padding-bottom: 60px;
+    /* justify-content: center; */
+}

@@ -1,0 +1,35 @@
+.appFooter {
+  width: 100%;
+  background: linear-gradient(90deg, #406490, #52b4e8);
+  color: whitesmoke;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Внутренние элементы — ТОЛЬКО через :global */
+.appFooter :global(p) {
+  margin: 0;
+  font-size: 14px;
+}
+
+.appFooter :global(a) {
+  color: whitesmoke;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.appFooter :global(a:hover) {
+  color: #ccc;
+}
